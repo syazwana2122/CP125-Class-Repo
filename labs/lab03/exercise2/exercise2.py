@@ -11,8 +11,8 @@ def count_stops(stations, start_station, end_station):
     end = find_station(stations, end_station)
 
     if start == -1 or end == -1:
-        return -1
-    return (end-start)
+        return - 1
+    return (end - start)
 
 stations = ["Central", "Marina", "Bukit", "Orchard", "Sentosa"]
 print(count_stops(stations, "Central", "Sentosa"))
